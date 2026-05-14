@@ -1,0 +1,26 @@
+# Credentials and config
+C:\creds\
+*.xml
+config.json
+.env
+
+# Bundled modules (install via Install-Modules.ps1)
+Modules/
+
+# Logs
+Logs/
+*.log
+
+# AI agent config files
+.cursorrules
+AGENTS.md
+CLAUDE.md
+CODEX.md
+GEMINI.md
+PROJECT_PLAN.md
+.claude/
+.cursor/
+
+# IDE config
+*.code-workspace
+.vscode/
